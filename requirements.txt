@@ -1,0 +1,11 @@
+bumpversion
+ipython
+nbsphinx==0.4.3
+pre-commit
+pytest
+pytest-cov
+sphinx<2
+sphinx-prompt
+tox
+
+-e .
